@@ -1,0 +1,13 @@
+# Private settings: never upload these
+secrets.h
+
+# Arduino build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
