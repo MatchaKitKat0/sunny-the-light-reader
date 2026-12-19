@@ -327,7 +327,7 @@ const unsigned long PIN_LOCK_MS = 60000;
 // commit a filled-in list to a public repository.
 struct WiFiCred { const char* ssid; const char* pass; };
 const WiFiCred WIFI_NETWORKS[] = {
-  // { "name", "password" },   ← add networks here (keep them out of GitHub)
+  // { "name", "password" },   ← add networks here
 };
 const int NUM_WIFI_NETWORKS = sizeof(WIFI_NETWORKS) / sizeof(WIFI_NETWORKS[0]);
 
