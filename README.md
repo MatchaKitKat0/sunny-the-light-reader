@@ -1,4 +1,6 @@
-# Sunny the Light Reader by YP Yuanpu Wang
+# Sunny the Light Reader by YP Yuanpu Wang 
+
+![Sunny the Light Reader](docs/sunny.jpg)
 
 Firmware for Sunny, a multi-light-sensor module built around the Seeed XIAO ESP32-C3. Sunny measures the colour spectrum, infrared and UV, shows the readings on a tiny screen and on a web dashboard, and can record them to a microSD card.
 
