@@ -39,12 +39,12 @@ Schematics and board files go in [`hardware/`](hardware/).
 ## Repository layout
 
 ```
-firmware/sunny_qr/    the Arduino sketch (open sunny_qr.ino)
+firmware/sunny_v2/    the Arduino sketch (open sunny_v2.ino)
 hardware/             schematic, PCB files, parts list
 docs/                 photos and wiring diagrams
 ```
 
-All files in `firmware/sunny_qr/` must stay together in a folder named `sunny_qr`, because the Arduino IDE requires the folder name to match the `.ino` file.
+All files in `firmware/sunny_v2/` must stay together in a folder named `sunny_v2`, because the Arduino IDE requires the folder name to match the `.ino` file.
 
 ## Uploading the firmware
 
@@ -54,7 +54,7 @@ All files in `firmware/sunny_qr/` must stay together in a folder named `sunny_qr
    - Adafruit AS7341
    - Adafruit TSL2591
    - Adafruit VEML6075
-3. Open `firmware/sunny_qr/sunny_qr.ino`.
+3. Open `firmware/sunny_v2/sunny_v2.ino`.
 4. Set the options in the **Tools** menu:
    - **Board:** XIAO_ESP32C3 (or ESP32C3 Dev Module)
    - **Partition Scheme:** Huge APP (3MB No OTA/1MB SPIFFS). This is required, because the sketch does not fit the default partition. If your board entry has no Partition Scheme menu, pick ESP32C3 Dev Module instead.
@@ -66,19 +66,7 @@ Do not hold the left button while powering on: it is also the BOOT button.
 
 ## Using Sunny
 
-1. Switch Sunny on. The first screen shows a QR code.
-2. Scan the code with a phone camera to join Sunny's own WiFi. A welcome page pops up with a button to the dashboard.
-3. If the code won't scan, press the right button for the network name and password as text, then open `http://192.168.4.1`.
-
-The dashboard shows live readings, starts and stops recordings, and lets you download them as CSV files. The Settings page adds Sunny to a home or venue WiFi, and sets an optional owner PIN.
-
-Buttons:
-
-- **Right, short press:** next screen
-- **Left, short press:** start or stop recording (Sunny asks first: left = no, right = yes)
-- **Right, hold 3 seconds:** look for a known WiFi network now
-
-Once Sunny has joined another WiFi it also answers at `http://<DEVICE_ID>.local` (for example `http://sunny-1.local`), and sends its readings as tab-separated UDP packets to the addresses in `UDP_TARGETS` on port 9000.
+See the online user manual: [Sunny the Light Reader User Manual](https://ypypyp.notion.site/Sunny-the-Light-Reader-User-Manual-43bbe7859c2f81eea779d1e252053327)
 
 ## WiFi passwords
 
